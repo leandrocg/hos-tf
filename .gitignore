@@ -1,0 +1,16 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+.terraform.tfstate.lock.info
+*.tfvars
+*._override.tf
+*._override.tf.json
+override.tf
+override.tf.json
+
+# Keep lockfile under version control
+!.terraform.lock.hcl
+
+
